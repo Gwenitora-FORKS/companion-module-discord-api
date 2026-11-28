@@ -39,7 +39,7 @@
 		"node": "^22.22"
 	},
 	"dependencies": {
-		"@companion-module/base": "~2.1.0",
+		"@companion-module/base": "~2.2.2",
 		"@distdev/discord-ipc": "^1.1.0",
 		"companion-module-utils": "^0.4.0"
 	},
